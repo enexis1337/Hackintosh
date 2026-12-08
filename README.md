@@ -6,7 +6,7 @@ opencore config based on this [repository](https://github.com/DirieSoftie/TUF-GA
 
 # Info
 * Monterey
-* OpenCore 0.8.2
+* OpenCore 1.0.8
 * ASUS TUF Gaming B560M-Plus WiFi
 * Processor: i5 11400F (11-gen)
 * Nvidia Geforce GTX 950 (Patched using [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher/).)
